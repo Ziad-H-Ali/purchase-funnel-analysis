@@ -1,0 +1,9 @@
+﻿platform_segment,visited,viewed_product,added_to_cart,began_checkout,purchased,pct_visit_to_product,pct_product_to_cart,pct_cart_to_checkout,pct_checkout_to_purchase,pct_full_journey
+Total / All,269792,61224,12544,9715,4419,22.69,20.48,45.1,45.49,1.08
+Web,155328,34288,6768,5198,2278,22.07,19.73,43.44,43.82,0.94
+iOS,30402,6527,1244,992,405,21.47,19.06,44.77,40.83,0.85
+Windows,30326,6657,1211,935,360,21.95,18.16,42.36,38.5,0.76
+Android,22650,4899,910,696,282,21.63,18.58,42.2,40.52,0.79
+Macintosh,19530,4303,805,612,245,22.03,18.71,43.48,40.03,0.86
+<Other>,6585,1376,267,194,79,20.9,19.4,44.19,40.72,0.82
+Multi-Device,4971,3174,1339,1088,770,63.85,42.19,59.37,70.77,11.43
